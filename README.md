@@ -5,7 +5,7 @@ default) for structured JSON answers.
 
 ## Install
 
-From GitHub (not on PyPI), Python 3.12+:
+From GitHub (not on PyPI), Python 3.13+:
 
 ```sh
 uv add "museclient @ git+https://github.com/gojiplus/museclient"
