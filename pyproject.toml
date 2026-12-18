@@ -14,6 +14,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
     "openai>=3.35",
@@ -29,6 +30,7 @@ docs = ["sphinx>=8", "furo", "myst-parser", "sphinx-copybutton", "py-canon @ git
 Homepage = "https://github.com/gojiplus/museclient"
 Repository = "https://github.com/gojiplus/museclient"
 Issues = "https://github.com/gojiplus/museclient/issues"
+Documentation = "https://gojiplus.github.io/museclient/"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.14"]
