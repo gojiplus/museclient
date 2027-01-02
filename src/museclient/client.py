@@ -32,12 +32,15 @@ import json
 import os
 import time
 import tomllib
-from collections.abc import Callable
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 import httpx
 import jsonschema
 import openai
+
+if TYPE_CHECKING:
+    from collections.abc import Callable
 
 MODEL = "muse-spark-1.3-contributor"
 BASE_URL = "https://api.meta.ai/v1"
